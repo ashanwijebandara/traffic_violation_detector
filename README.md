@@ -4,13 +4,9 @@
 
 2. myenv\Scripts\activate  
 
-3. pip install opencv-python  
+3. pip install -r requirements.txt
 
-4. pip install ultralytics
+4. python track.py (If want to test)
 
-5. pip install cvzone
-
-6. python track.py
-
-7. python pmain.py
+5. python pmain.py
 
